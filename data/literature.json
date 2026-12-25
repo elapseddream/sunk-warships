@@ -1,0 +1,515 @@
+{
+  "metadata": {
+    "title": "反法西斯战争沉没舰艇 · 文献与影像",
+    "note": "文献卡片用于补充舰船原貌、战损、残骸和战伤报告的图像与文字线索；图片均保存在本地 assets/literature 目录，来源与许可在每张卡片中标注。"
+  },
+  "items": [
+    {
+      "id": "lit-report-yorktown-cover",
+      "title": "U.S.S. Yorktown Loss in Action: Midway, 4–7 June 1942",
+      "title_en": "U.S.S. Yorktown Loss in Action: Midway, 4–7 June 1942",
+      "kind": "报告",
+      "date": "1942",
+      "ship_ids": [
+        "us-uss-yorktown-cv5",
+        "uss-hammann-dd412"
+      ],
+      "battle_ids": [
+        "battle-midway"
+      ],
+      "image": "assets/literature/report-yorktown-cover.jpg",
+      "image_alt": "约克城号中途岛战伤报告封面",
+      "caption": "美国海军战伤报告封面：约克城号在中途岛之战中的损失分析。",
+      "excerpt": "报告按炸弹命中、鱼雷命中、火灾与进水、损管、最终救援和潜艇雷击等章节，分项分析约克城号的沉没过程；报告第 VII 节还专门讨论可能与哈曼号深水炸弹有关的损伤。",
+      "source_label": "NHHC / HyperWar · U.S.S. Yorktown War Damage Report",
+      "source_url": "https://www.ibiblio.org/hyperwar/USN/rep/WDR/U.S.S.%20YORKTOWN%20%28CV-5%29,%20BOMB%20AND%20TORPEDO%20DAMAGE%20-%20Midway,%20June%204%20to%207,%201942%20%28LOST%20IN%20ACTION%29.pdf",
+      "document_url": "https://www.ibiblio.org/hyperwar/USN/rep/WDR/U.S.S.%20YORKTOWN%20%28CV-5%29,%20BOMB%20AND%20TORPEDO%20DAMAGE%20-%20Midway,%20June%204%20to%207,%201942%20%28LOST%20IN%20ACTION%29.pdf",
+      "license": "美国政府作品（NHHC / HyperWar 存档）"
+    },
+    {
+      "id": "lit-report-yorktown-page1",
+      "title": "约克城号战伤报告 · Section I Foreword",
+      "title_en": "U.S.S. Yorktown War Damage Report — Foreword",
+      "kind": "报告",
+      "date": "1942",
+      "ship_ids": [
+        "us-uss-yorktown-cv5",
+        "uss-hammann-dd412"
+      ],
+      "battle_ids": [
+        "battle-midway"
+      ],
+      "image": "assets/literature/report-yorktown-page1.jpg",
+      "image_alt": "约克城号战伤报告前言页",
+      "caption": "报告前言页：三枚炸弹、两条航空鱼雷以及后来的潜艇鱼雷如何逐步导致倾覆。",
+      "excerpt": "前言记载：6月4日下午约克城号被三枚炸弹和两枚航空鱼雷命中，火灾一度受控但进水导致左倾；6月6日损管救援进行中又遭潜艇鱼雷命中，最终于6月7日倾覆沉没。",
+      "source_label": "NHHC / HyperWar · U.S.S. Yorktown War Damage Report (PDF p.4)",
+      "source_url": "https://www.ibiblio.org/hyperwar/USN/rep/WDR/U.S.S.%20YORKTOWN%20%28CV-5%29,%20BOMB%20AND%20TORPEDO%20DAMAGE%20-%20Midway,%20June%204%20to%207,%201942%20%28LOST%20IN%20ACTION%29.pdf",
+      "document_url": "https://www.ibiblio.org/hyperwar/USN/rep/WDR/U.S.S.%20YORKTOWN%20%28CV-5%29,%20BOMB%20AND%20TORPEDO%20DAMAGE%20-%20Midway,%20June%204%20to%207,%201942%20%28LOST%20IN%20ACTION%29.pdf",
+      "license": "美国政府作品（NHHC / HyperWar 存档）"
+    },
+    {
+      "id": "lit-report-northampton",
+      "title": "U.S.S. Northampton (CA-26) Loss in Action: Tassafaronga",
+      "title_en": "U.S.S. Northampton (CA-26) Loss in Action, 30 November 1942",
+      "kind": "报告",
+      "date": "1942",
+      "ship_ids": [
+        "us-uss-northampton-ca26"
+      ],
+      "battle_ids": [
+        "battle-tassafaronga"
+      ],
+      "image": "",
+      "image_alt": "",
+      "caption": "美国海军舰船局战伤报告 NAVSHIPS 41 (424)：北安普顿号在塔萨法隆加夜战中的损失。",
+      "excerpt": "报告分析北安普顿号被日本驱逐舰鱼雷击中后的进水、侧倾和损管过程；指出尽管多数抽水设备仍在，舰体迅速倾斜，最终于1942年11月30日沉没。",
+      "source_label": "NHHC / HyperWar · War Damage Report CA-26",
+      "source_url": "http://www.ibiblio.org/hyperwar/NHC/WarDamageReports/WarDamageReportCA26/WarDamageReportCA26.html",
+      "document_url": "http://www.ibiblio.org/hyperwar/NHC/WarDamageReports/WarDamageReportCA26/WarDamageReportCA26.html",
+      "license": "美国政府作品（NHHC / HyperWar 存档）"
+    },
+    {
+      "id": "lit-report-lexington",
+      "title": "U.S.S. Lexington (CV-2) Loss in Action: Coral Sea",
+      "title_en": "U.S.S. Lexington (CV-2) Loss in Action, 8 May 1942",
+      "kind": "报告",
+      "date": "1942",
+      "ship_ids": [
+        "us-uss-lexington-cv2"
+      ],
+      "battle_ids": [
+        "battle-coral-sea"
+      ],
+      "image": "",
+      "image_alt": "",
+      "caption": "美国海军战伤报告 NAVSHIPS 16 (424)：列克星敦号在珊瑚海海战中的损失。",
+      "excerpt": "报告记录列克星敦号在珊瑚海被日本舰载机炸弹命中后，航空汽油蒸气爆炸和内部火灾如何失控，最终由美军驱逐舰菲尔普斯号以鱼雷自沉。",
+      "source_label": "NHHC / HyperWar · War Damage Report CV-2",
+      "source_url": "http://ibiblio.org/hyperwar/NHC/WarDamageReports/WarDamageReportCV2/WarDamageReportCV2.html",
+      "document_url": "http://ibiblio.org/hyperwar/NHC/WarDamageReports/WarDamageReportCV2/WarDamageReportCV2.html",
+      "license": "美国政府作品（NHHC / HyperWar 存档）"
+    },
+    {
+      "id": "lit-hms-hood-1924",
+      "title": "HMS Hood，1924年航拍",
+      "title_en": "HMS Hood aerial view, 1924",
+      "kind": "原貌",
+      "date": "1924",
+      "ship_ids": [
+        "hms-hood"
+      ],
+      "battle_ids": [
+        "battle-denmark-strait"
+      ],
+      "image": "assets/literature/hms-hood-1924.jpg",
+      "image_alt": "胡德号战列巡洋舰1924年航拍照片",
+      "caption": "第一次世界大战后“胡德”号仍被视作英国皇家海军最具象征性的主力舰之一。",
+      "excerpt": "“胡德”号于1920年服役，是当时世界上最大的战列巡洋舰；1941年5月24日在丹麦海峡与“俾斯麦”号、“欧根亲王”号交战时发生弹药库爆炸，迅速沉没。",
+      "source_label": "Naval Encyclopedia · HMS Hood",
+      "source_url": "https://naval-encyclopedia.com/ww2/uk/hms-hood.php",
+      "document_url": "",
+      "license": "历史照片；来源页标注为 HMS Hood"
+    },
+    {
+      "id": "lit-hms-hood-explosion-1941",
+      "title": "HMS Hood 爆炸，1941年5月24日",
+      "title_en": "Explosion of HMS Hood, Battle of the Denmark Strait",
+      "kind": "战损",
+      "date": "1941-05-24",
+      "ship_ids": [
+        "hms-hood"
+      ],
+      "battle_ids": [
+        "battle-denmark-strait"
+      ],
+      "image": "assets/literature/hms-hood-explosion-1941.jpg",
+      "image_alt": "从欧根亲王号方向拍摄的胡德号爆炸",
+      "caption": "从德国重巡洋舰“欧根亲王”号方向拍摄的“胡德”号爆炸画面。",
+      "excerpt": "照片记录“胡德”号弹药库爆炸后舰体中部腾起烟柱的瞬间；其沉没使英国皇家海军失去一艘标志性主力舰，也促使“威尔士亲王”号独自脱离接触。",
+      "source_label": "NHHC / HyperWar · Battle of the Denmark Strait, Photo NH 69724",
+      "source_url": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/events/wwii-atl/batlt-41/bismk-c3.htm",
+      "document_url": "",
+      "license": "美国海军历史与遗产司令部藏图（美国政府作品）"
+    },
+    {
+      "id": "lit-hms-ark-royal-1939",
+      "title": "HMS Ark Royal，1939年",
+      "title_en": "HMS Ark Royal, circa 1939",
+      "kind": "原貌",
+      "date": "1939",
+      "ship_ids": [
+        "hms-ark-royal"
+      ],
+      "battle_ids": [
+        "battle-pedestal"
+      ],
+      "image": "assets/literature/hms-ark-royal-1939.jpg",
+      "image_alt": "英国皇家海军皇家方舟号航空母舰1939年照片",
+      "caption": "英国皇家海军“皇家方舟”号航空母舰，1941年11月13日在直布罗陀外海被德国潜艇U-81击沉。",
+      "excerpt": "“皇家方舟”号是英国在1930年代建造的现代化舰队航母，1941年11月执行向马耳他运送飞机任务后返回直布罗陀途中被U-81的鱼雷命中，电缆损坏、进水失控，次日沉没。",
+      "source_label": "NHHC / HyperWar · HMS Ark Royal",
+      "source_url": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/sh-fornv/uk/uksh-a/arkroyl2.htm",
+      "document_url": "",
+      "license": "美国海军历史与遗产司令部藏图（美国政府作品）"
+    },
+    {
+      "id": "lit-uss-arizona-1930s",
+      "title": "USS Arizona，1930年代",
+      "title_en": "USS Arizona (BB-39), 1930s",
+      "kind": "原貌",
+      "date": "1930s",
+      "ship_ids": [
+        "us-uss-arizona-bb39"
+      ],
+      "battle_ids": [
+        "battle-pearl-harbor"
+      ],
+      "image": "assets/literature/uss-arizona-1930s.jpg",
+      "image_alt": "USS Arizona 1930年代航行照片",
+      "caption": "1930年代在海上航行的“亚利桑那”号战列舰。",
+      "excerpt": "“亚利桑那”号在1941年12月7日珍珠港事件中被日本舰载机投下的炸弹击中前部弹药库，发生剧烈爆炸并迅速沉没，现已成为珍珠港国家纪念馆。",
+      "source_label": "NHHC / HyperWar · USS Arizona (BB-39)",
+      "source_url": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/sh-usn/usnsh-a/bb39.htm",
+      "document_url": "",
+      "license": "美国海军历史与遗产司令部藏图（美国政府作品）"
+    },
+    {
+      "id": "lit-uss-oklahoma-1920",
+      "title": "USS Oklahoma，1920年",
+      "title_en": "USS Oklahoma at Guantanamo Bay, 1920",
+      "kind": "原貌",
+      "date": "1920-01-01",
+      "ship_ids": [
+        "us-uss-oklahoma-bb37"
+      ],
+      "battle_ids": [
+        "battle-pearl-harbor"
+      ],
+      "image": "assets/literature/uss-oklahoma-1920.jpg",
+      "image_alt": "USS Oklahoma 1920年在关塔那摩湾",
+      "caption": "“俄克拉何马”号战列舰，1920年1月1日摄于古巴关塔那摩湾。",
+      "excerpt": "“俄克拉何马”号是一艘内华达级战列舰；1941年珍珠港事件中她被多条鱼雷命中而倾覆，1943年被打捞浮起但未修复，最终在拖往拆解途中沉没。",
+      "source_label": "NHHC / HyperWar · USS Oklahoma (BB-37)",
+      "source_url": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/sh-usn/usnsh-o/bb37.htm",
+      "document_url": "",
+      "license": "美国海军历史与遗产司令部藏图（美国政府作品）"
+    },
+    {
+      "id": "lit-uss-oklahoma-capsized-1941",
+      "title": "珍珠港事件后的 USS Oklahoma",
+      "title_en": "Capsized USS Oklahoma at Pearl Harbor",
+      "kind": "战损",
+      "date": "1941-12-08",
+      "ship_ids": [
+        "us-uss-oklahoma-bb37"
+      ],
+      "battle_ids": [
+        "battle-pearl-harbor"
+      ],
+      "image": "assets/literature/uss-oklahoma-capsized-1941.jpg",
+      "image_alt": "珍珠港事件后倾覆的俄克拉何马号",
+      "caption": "“俄克拉何马”号倾覆于珍珠港泊位，救援人员正在船体外侧切割营救被困舰员。",
+      "excerpt": "照片展示珍珠港事件后“战列舰排”的惨状：左侧是倾覆的“俄克拉何马”号，中间是坐沉的“西弗吉尼亚”号，右侧远处仍在燃烧的是“亚利桑那”号。",
+      "source_label": "NHHC / HyperWar · Photo 80-G-32596",
+      "source_url": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/images/g30000/g32596c.htm",
+      "document_url": "",
+      "license": "美国海军历史与遗产司令部藏图（美国政府作品）"
+    },
+    {
+      "id": "lit-uss-lexington-1933",
+      "title": "USS Lexington，1933年",
+      "title_en": "USS Lexington off Diamond Head, 1933",
+      "kind": "原貌",
+      "date": "1933-02-02",
+      "ship_ids": [
+        "us-uss-lexington-cv2"
+      ],
+      "battle_ids": [
+        "battle-coral-sea"
+      ],
+      "image": "assets/literature/uss-lexington-1933.jpg",
+      "image_alt": "USS Lexington 1933年在夏威夷海域",
+      "caption": "“列克星敦”号航空母舰，1933年2月2日摄于夏威夷钻石头山附近海域。",
+      "excerpt": "“列克星敦”号是美国海军最早的大型舰队航母之一；1942年5月8日在珊瑚海海战中被日本舰载机炸弹命中，随后因航空汽油爆炸和火灾被迫弃舰，由菲尔普斯号以鱼雷自沉。",
+      "source_label": "NHHC / HyperWar · USS Lexington (CV-2)",
+      "source_url": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/sh-usn/usnsh-l/cv2.htm",
+      "document_url": "",
+      "license": "美国海军历史与遗产司令部藏图（美国政府作品）"
+    },
+    {
+      "id": "lit-uss-lexington-burning-1942",
+      "title": "珊瑚海海战中的 USS Lexington",
+      "title_en": "USS Lexington burning, Battle of the Coral Sea",
+      "kind": "战损",
+      "date": "1942-05-08",
+      "ship_ids": [
+        "us-uss-lexington-cv2"
+      ],
+      "battle_ids": [
+        "battle-coral-sea"
+      ],
+      "image": "assets/literature/uss-lexington-burning-1942.jpg",
+      "image_alt": "珊瑚海海战中燃烧中的列克星敦号",
+      "caption": "1942年5月8日，遭受日本舰载机轰炸后起火并准备弃舰的“列克星敦”号。",
+      "excerpt": "日本飞机投下的炸弹引发机库和航空汽油火灾。舰内发生多次爆炸，损管人员无法控制火势，舰长下令弃舰；驱逐舰菲尔普斯号随后以鱼雷将其击沉。",
+      "source_label": "NHHC / HyperWar · Photo NH 51382",
+      "source_url": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/images/h51000/h51382c.htm",
+      "document_url": "",
+      "license": "美国海军历史与遗产司令部藏图（美国政府作品）"
+    },
+    {
+      "id": "lit-uss-yorktown-history",
+      "title": "USS Yorktown (CV-5) 历史影像",
+      "title_en": "USS Yorktown (CV-5) historical view",
+      "kind": "原貌",
+      "date": "1940s",
+      "ship_ids": [
+        "us-uss-yorktown-cv5"
+      ],
+      "battle_ids": [
+        "battle-coral-sea",
+        "battle-midway"
+      ],
+      "image": "assets/literature/uss-yorktown-history.jpg",
+      "image_alt": "USS Yorktown CV-5 历史照片",
+      "caption": "“约克城”号航空母舰的历史影像；其在中途岛海战中先遭炸弹重创，后遭潜艇雷击沉没。",
+      "excerpt": "“约克城”号参加了珊瑚海海战和中途岛海战。中途岛海战中，她先被日本舰载机炸弹命中，经损管修复后被日本潜艇伊-168号再次雷击，于1942年6月7日沉没。",
+      "source_label": "NOAA Ocean Exploration · USS Yorktown (CV-5)",
+      "source_url": "https://origin.oceanexplorer.noaa.gov/photogrammetry/uss-yorktown-cv-5-2025/",
+      "document_url": "",
+      "license": "NOAA Ocean Exploration 页面配图；照片本身为历史影像"
+    },
+    {
+      "id": "lit-uss-yorktown-damaged-1942",
+      "title": "中途岛海战中的 USS Yorktown",
+      "title_en": "USS Yorktown dead in the water after Japanese bombing, 4 June 1942",
+      "kind": "战损",
+      "date": "1942-06-04",
+      "ship_ids": [
+        "us-uss-yorktown-cv5"
+      ],
+      "battle_ids": [
+        "battle-midway"
+      ],
+      "image": "assets/literature/uss-yorktown-damaged-1942.jpg",
+      "image_alt": "中途岛海战中被炸弹击中的约克城号",
+      "caption": "1942年6月4日，约克城号被日本舰载机炸弹命中后失去航行能力，舰上仍可见烟柱。",
+      "excerpt": "照片摄于首波空袭后约一小时。约克城号被三枚炸弹命中，但随后损管人员重新恢复航行；6月6日又被潜艇伊-168号的两条鱼雷击中，次日倾覆沉没。",
+      "source_label": "NHHC / HyperWar · Photo 80-G-32301",
+      "source_url": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/images/g30000/g32301c.htm",
+      "document_url": "",
+      "license": "美国海军历史与遗产司令部藏图（美国政府作品）"
+    },
+    {
+      "id": "lit-uss-yorktown-wreck-flight-deck",
+      "title": "USS Yorktown 残骸 · 飞行甲板",
+      "title_en": "USS Yorktown wreck: flight deck",
+      "kind": "残骸",
+      "date": "2025",
+      "ship_ids": [
+        "us-uss-yorktown-cv5"
+      ],
+      "battle_ids": [
+        "battle-midway"
+      ],
+      "image": "assets/literature/uss-yorktown-wreck-flightdeck.jpg",
+      "image_alt": "约克城号沉船残骸飞行甲板的三维摄影测量图",
+      "caption": "NOAA Ocean Exploration 2025年“Beyond the Blue”航次对约克城号残骸进行 ROV 拍摄与摄影测量。",
+      "excerpt": "约克城号残骸位于中途岛附近约5000米深的海底。本图为其倾覆舰体的飞行甲板区域，可以看到舰体翻覆后甲板朝向海底的方向关系。",
+      "source_label": "NOAA Ocean Exploration · USS Yorktown (CV-5) (2025)",
+      "source_url": "https://origin.oceanexplorer.noaa.gov/photogrammetry/uss-yorktown-cv-5-2025/",
+      "document_url": "",
+      "license": "NOAA Ocean Exploration（2025 Beyond the Blue 航次）"
+    },
+    {
+      "id": "lit-uss-yorktown-wreck-bridge",
+      "title": "USS Yorktown 残骸 · 舰桥与上层建筑",
+      "title_en": "USS Yorktown wreck: bridge and superstructure",
+      "kind": "残骸",
+      "date": "2025",
+      "ship_ids": [
+        "us-uss-yorktown-cv5"
+      ],
+      "battle_ids": [
+        "battle-midway"
+      ],
+      "image": "assets/literature/uss-yorktown-wreck-bridge.jpg",
+      "image_alt": "约克城号残骸舰桥区域的三维摄影测量图",
+      "caption": "约克城号残骸的舰桥和上层建筑区域，NOAA 三维摄影测量。",
+      "excerpt": "残骸出水深度约五千米，舰体整体较为完整但也可见长期海水侵蚀。图为舰桥及上层建筑区域，是研究约克城号沉没姿态的重要影像资料。",
+      "source_label": "NOAA Ocean Exploration · USS Yorktown (CV-5) (2025)",
+      "source_url": "https://origin.oceanexplorer.noaa.gov/photogrammetry/uss-yorktown-cv-5-2025/",
+      "document_url": "",
+      "license": "NOAA Ocean Exploration（2025 Beyond the Blue 航次）"
+    },
+    {
+      "id": "lit-uss-northampton-1941",
+      "title": "USS Northampton，1941年",
+      "title_en": "USS Northampton at Brisbane, August 1941",
+      "kind": "原貌",
+      "date": "1941-08",
+      "ship_ids": [
+        "us-uss-northampton-ca26"
+      ],
+      "battle_ids": [
+        "battle-santa-cruz",
+        "battle-tassafaronga"
+      ],
+      "image": "assets/literature/uss-northampton-1941.jpg",
+      "image_alt": "USS Northampton 1941年停泊布里斯班",
+      "caption": "“北安普顿”号重巡洋舰，1941年8月停泊于澳大利亚布里斯班。",
+      "excerpt": "“北安普顿”号先后参加圣克鲁斯海战和塔萨法隆加海战；1942年11月30日夜间被日本驱逐舰鱼雷击中，舰体迅速倾斜并沉没。",
+      "source_label": "NHHC / HyperWar · USS Northampton (CA-26)",
+      "source_url": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/sh-usn/usnsh-n/ca26.htm",
+      "document_url": "",
+      "license": "美国海军历史与遗产司令部藏图（美国政府作品）"
+    },
+    {
+      "id": "lit-uss-indianapolis-1945",
+      "title": "USS Indianapolis，1945年",
+      "title_en": "USS Indianapolis at Mare Island, July 1945",
+      "kind": "原貌",
+      "date": "1945-07-10",
+      "ship_ids": [
+        "us-uss-indianapolis-ca35"
+      ],
+      "battle_ids": [],
+      "image": "assets/literature/uss-indianapolis-1945.jpg",
+      "image_alt": "USS Indianapolis 1945年7月停泊马雷岛",
+      "caption": "“印第安纳波利斯”号重巡洋舰，1945年7月10日摄于马雷岛。",
+      "excerpt": "“印第安纳波利斯”号在1945年7月30日被日本潜艇伊-58击沉，是二战中美国海军最后一批被击沉的大型军舰之一；2017年其残骸在菲律宾海约5500米深处被发现。",
+      "source_label": "NHHC / HyperWar · USS Indianapolis (CA-35)",
+      "source_url": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/sh-usn/usnsh-i/ca35.htm",
+      "document_url": "",
+      "license": "美国海军历史与遗产司令部藏图（美国政府作品）"
+    },
+    {
+      "id": "lit-uss-hornet-1942",
+      "title": "USS Hornet 与杜立特空袭",
+      "title_en": "USS Hornet launches B-25s for the Doolittle Raid, 18 April 1942",
+      "kind": "原貌",
+      "date": "1942-04-18",
+      "ship_ids": [
+        "us-uss-hornet-cv8"
+      ],
+      "battle_ids": [
+        "battle-midway",
+        "battle-santa-cruz"
+      ],
+      "image": "assets/literature/uss-hornet-1942.jpg",
+      "image_alt": "大黄蜂号起飞B-25轰炸机",
+      "caption": "1942年4月18日，“大黄蜂”号正在起飞执行杜立特空袭的 B-25 轰炸机。",
+      "excerpt": "“大黄蜂”号参加了中途岛海战和圣克鲁斯海战；1942年10月27日在圣克鲁斯海战中受重创后被己方驱逐舰击沉。",
+      "source_label": "NHHC / HyperWar · USS Hornet (CV-8)",
+      "source_url": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/sh-usn/usnsh-h/cv8.htm",
+      "document_url": "",
+      "license": "美国海军历史与遗产司令部藏图（美国政府作品）"
+    },
+    {
+      "id": "lit-uss-princeton-1944",
+      "title": "USS Princeton，1944年",
+      "title_en": "USS Princeton off Puget Sound, 1 January 1944",
+      "kind": "原貌",
+      "date": "1944-01-01",
+      "ship_ids": [
+        "us-uss-princeton-cvl23"
+      ],
+      "battle_ids": [
+        "battle-leyte-gulf"
+      ],
+      "image": "assets/literature/uss-princeton-1944.jpg",
+      "image_alt": "USS Princeton 1944年停泊普吉特 Sound",
+      "caption": "“普林斯顿”号轻型航空母舰，1944年1月1日摄于普吉特湾海军造船厂附近。",
+      "excerpt": "“普林斯顿”号在1944年10月24日莱特湾海战期间被日本炸弹击中，机库内发生连锁爆炸，最终由美军驱逐舰自沉。",
+      "source_label": "NHHC / HyperWar · USS Princeton (CVL-23)",
+      "source_url": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/sh-usn/usnsh-p/cvl23.htm",
+      "document_url": "",
+      "license": "美国海军历史与遗产司令部藏图（美国政府作品）"
+    },
+    {
+      "id": "lit-uss-arizona-shrine-room",
+      "title": "USS Arizona Memorial · 悼灵室名录墙",
+      "title_en": "The Shrine Room, USS Arizona Memorial",
+      "kind": "场馆",
+      "date": "2018",
+      "ship_ids": [
+        "us-uss-arizona-bb39"
+      ],
+      "battle_ids": [
+        "battle-pearl-harbor"
+      ],
+      "image": "assets/literature/uss-arizona-memorial-shrine-room.jpg",
+      "image_alt": "亚利桑那号纪念馆悼灵室内的阵亡者姓名墙",
+      "caption": "亚利桑那号纪念馆（USS Arizona Memorial）的悼灵室：白色大理石墙上刻着舰上阵亡者与后来归葬的幸存者姓名。",
+      "excerpt": "纪念馆横跨在亚利桑那号残骸上方，是珍珠港国家纪念馆的核心纪念设施；悼灵室与游客中心的展览共同承担纪念、研究和教育功能。",
+      "source_label": "NPGallery / U.S. National Park Service · The Shrine Room",
+      "source_url": "https://npgallery.nps.gov/AssetDetail/FEE68A92-1DD8-B71B-0B9F1048EF7D0D7D",
+      "document_url": "",
+      "license": "US Navy photo · Public domain: Full Granting Rights（NPGallery）"
+    },
+    {
+      "id": "lit-pearl-harbor-visitor-center",
+      "title": "珍珠港游客中心（内含两座博物馆）",
+      "title_en": "Pearl Harbor Visitor Center",
+      "kind": "场馆",
+      "date": "现代",
+      "ship_ids": [
+        "us-uss-arizona-bb39"
+      ],
+      "battle_ids": [
+        "battle-pearl-harbor"
+      ],
+      "image": "assets/literature/pearl-harbor-visitor-center.jpg",
+      "image_alt": "珍珠港游客中心建筑外观夜景",
+      "caption": "珍珠港游客中心（Pearl Harbor Visitor Center）入口夜景；游客中心内设两座博物馆、两座影院和户外展区。",
+      "excerpt": "游客中心位于珍珠港国家纪念馆，是前往亚利桑那号纪念馆的出发点；馆内展览介绍1941年12月7日的事件与太平洋战争，帮助理解亚利桑那号的沉没与后续纪念。",
+      "source_label": "NPS · Pearl Harbor National Memorial photo",
+      "source_url": "https://www.nps.gov/common/uploads/structured_data/6E5D5C03-C701-0F6B-FB7BF0935A817ED0.jpg",
+      "document_url": "",
+      "license": "U.S. National Park Service（美国政府作品）"
+    },
+    {
+      "id": "lit-uss-arizona-memorial-aerial",
+      "title": "从空中看 USS Arizona 残骸与纪念馆",
+      "title_en": "The USS Arizona wreck and Memorial from above",
+      "kind": "场馆",
+      "date": "现代",
+      "ship_ids": [
+        "us-uss-arizona-bb39"
+      ],
+      "battle_ids": [
+        "battle-pearl-harbor"
+      ],
+      "image": "assets/literature/uss-arizona-memorial-aerial.jpg",
+      "image_alt": "从空中俯瞰亚利桑那号残骸与横跨其上的白色纪念馆",
+      "caption": "从空中可见水下的亚利桑那号残骸与横跨其上的白色纪念馆，纪念馆前部可见炮塔基座。",
+      "excerpt": "亚利桑那号是舰上1177名官兵的最后安息地；纪念馆建于残骸之上，供后人悼念并了解珍珠港事件。",
+      "source_label": "NPS · The USS Arizona and Memorial",
+      "source_url": "https://www.nps.gov/common/uploads/structured_data/3C79B4DC-1DD8-B71B-0B1085B2619E5D12.jpg",
+      "document_url": "",
+      "license": "U.S. National Park Service（美国政府作品）"
+    },
+    {
+      "id": "lit-uss-arizona-memorial-turret",
+      "title": "USS Arizona Memorial 与露出水面的炮塔",
+      "title_en": "USS Arizona Memorial and turret",
+      "kind": "场馆",
+      "date": "现代",
+      "ship_ids": [
+        "us-uss-arizona-bb39"
+      ],
+      "battle_ids": [
+        "battle-pearl-harbor"
+      ],
+      "image": "assets/literature/uss-arizona-memorial-turret.jpg",
+      "image_alt": "从海面看亚利桑那号纪念馆与露出水面的炮塔",
+      "caption": "从海面看白色纪念馆与其后露出水面的亚利桑那号炮塔。",
+      "excerpt": "亚利桑那号纪念馆是一座横跨残骸的长条形白色建筑；其附近仍可见亚利桑那号露出水面的炮塔基座。",
+      "source_label": "NPS · USS Arizona Memorial and turret",
+      "source_url": "https://www.nps.gov/common/uploads/structured_data/3C7B6698-1DD8-B71B-0BB7F88DA8A2F9B0.jpg",
+      "document_url": "",
+      "license": "U.S. National Park Service（美国政府作品）"
+    }
+  ]
+}
